@@ -1,0 +1,82 @@
+{
+  "rows_raw": 45593,
+  "rows_cleaned": 40353,
+  "train_rows": 32282,
+  "test_rows": 8071,
+  "feature_columns": [
+    "distance_km",
+    "prep_time_min",
+    "delivery_person_age",
+    "delivery_person_ratings",
+    "vehicle_condition",
+    "multiple_deliveries",
+    "order_hour",
+    "hour_sin",
+    "hour_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "weather",
+    "traffic",
+    "vehicle_type",
+    "city_type",
+    "festival"
+  ],
+  "benchmarks": {
+    "Ridge Regression": {
+      "mae": 4.724,
+      "rmse": 5.931,
+      "r2": 0.6002
+    },
+    "Random Forest": {
+      "mae": 3.036,
+      "rmse": 3.749,
+      "r2": 0.8403
+    },
+    "HistGradientBoosting (Mean)": {
+      "mae": 3.014,
+      "rmse": 3.725,
+      "r2": 0.8423
+    },
+    "HistGradientBoosting (Median)": {
+      "mae": 3.018,
+      "rmse": 3.786,
+      "r2": 0.837
+    }
+  },
+  "quantile_losses": {
+    "pinball_q10": 0.573,
+    "pinball_q50": 1.509,
+    "pinball_q90": 0.601
+  },
+  "interval_80_coverage": 0.7672,
+  "categories": {
+    "weather": [
+      "Cloudy",
+      "Fog",
+      "Sandstorms",
+      "Stormy",
+      "Sunny",
+      "Windy"
+    ],
+    "traffic": [
+      "High",
+      "Jam",
+      "Low",
+      "Medium"
+    ],
+    "vehicle_type": [
+      "electric_scooter",
+      "motorcycle",
+      "scooter"
+    ],
+    "city_type": [
+      "Metropolitan",
+      "Semi-Urban",
+      "Urban"
+    ],
+    "festival": [
+      "No",
+      "Yes"
+    ]
+  }
+}
